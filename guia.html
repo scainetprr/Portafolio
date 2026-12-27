@@ -2,9 +2,27 @@
 <html lang="es">
 <head>
 <meta charset="UTF-8">
+<meta name="description" content="Guía completa de encantamientos de Minecraft: niveles, combinación y costos de mesas de encantamiento.">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="robots" content="noindex,nofollow">
 <title>Guía de Encantamientos · scainetprr</title>
+<link rel="canonical" href="https://scainetprr.hyperhard.space/guia.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="scainetprr — Staff Portfolio">
+<meta property="og:locale" content="es_CO">
+<meta property="og:title" content="Guía de Encantamientos · scainetprr">
+<meta property="og:description" content="Portafolio de scainetprr (Dylan David Gomez): 9 años creando servidores de Minecraft y 5 años como staff. Configuración, moderación y desarrollo.">
+<meta property="og:url" content="https://scainetprr.hyperhard.space/guia.html">
+<meta property="og:image" content="https://scainetprr.hyperhard.space/Imagenes/Banners/image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Guía de Encantamientos · scainetprr">
+<meta name="twitter:description" content="Portafolio de scainetprr (Dylan David Gomez): 9 años creando servidores de Minecraft y 5 años como staff. Configuración, moderación y desarrollo.">
+<meta name="twitter:image" content="https://scainetprr.hyperhard.space/Imagenes/Banners/image.jpg">
+<link rel="apple-touch-icon" href="https://scainetprr.hyperhard.space/Imagenes/apple-touch-icon.png">
+<meta name="theme-color" content="#040610">
+
 <link rel="icon" type="image/png" href="Imagenes/favicon.png">
 <style>
 :root{--bg:#040610;--card:#131a30;--line:#26304d;--red:#e11d2e;--blue:#2b7fff;--w:#eef1f8;--mut:#8b94ad;--grn:#3ddc84;--gld:#f5a623}
@@ -33,7 +51,7 @@ td b{color:#fff}
 .setbtn.on{background:var(--red);border-color:var(--red)}
 #setOut{background:#0a0e1c;border:1px solid var(--line);border-radius:10px;padding:14px;margin-top:12px;font-size:14px;min-height:40px}
 footer{color:var(--mut);font-size:12px;text-align:center;margin-top:26px}
-h1{background:linear-gradient(90deg,#ffffff,#ffc9d1 70%,#e11d2e);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;filter:drop-shadow(0 0 22px #e11d2e55)}
+h1{color:#fff}
 #stars{position:fixed;inset:0;z-index:0;pointer-events:none}
 .orb{position:fixed;border-radius:50%;filter:blur(110px);z-index:0;opacity:.2;pointer-events:none}
 .o1{width:480px;height:480px;background:#e11d2e;top:-160px;right:-120px;animation:drift 12s ease-in-out infinite alternate}
@@ -83,13 +101,13 @@ requestAnimationFrame(anim);
 <a class="back" href="index.html">&larr; Volver al portafolio</a>
 <h1>Guia de Encantamientos</h1>
 <p class="sub">Niveles maximos, incompatibilidades y armador de sets perfectos (Java 1.20+).</p>
-<input type="text" id="q" placeholder="Buscar encantamiento... (ej: filo, prot, infinidad)" oninput="draw()">
+<input aria-label="Buscar encantamiento..." type="text" id="q" placeholder="Buscar encantamiento... (ej: filo, prot, infinidad)" oninput="draw()">
 <div class="tags" id="tags"></div>
 <div class="card" style="padding:8px 10px">
 <table><thead><tr><th>Encanto</th><th>Max</th><th>Para</th><th>Choca con</th></tr></thead><tbody id="rows"></tbody></table>
 </div>
 <div class="card">
-<h3 style="margin-bottom:8px">Armador de set perfecto</h3>
+<h2 style="font-size:18.72px;margin-bottom:8px">Armador de set perfecto</h2>
 <p style="font-size:13px;color:var(--mut);margin-bottom:12px">Elige pieza y te digo los encantamientos ideales.</p>
 <div id="pieces">
 <button class="setbtn on" data-p="casco">Casco</button>

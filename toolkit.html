@@ -2,9 +2,27 @@
 <html lang="es">
 <head>
 <meta charset="UTF-8">
+<meta name="description" content="Staff Toolkit: calculadora de sanciones, plantilla de IGN y checklist de SS para moderadores de Minecraft.">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="robots" content="noindex,nofollow">
 <title>Staff Toolkit · scainetprr</title>
+<link rel="canonical" href="https://scainetprr.hyperhard.space/toolkit.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="scainetprr — Staff Portfolio">
+<meta property="og:locale" content="es_CO">
+<meta property="og:title" content="Staff Toolkit · scainetprr">
+<meta property="og:description" content="Portafolio de scainetprr (Dylan David Gomez): 9 años creando servidores de Minecraft y 5 años como staff. Configuración, moderación y desarrollo.">
+<meta property="og:url" content="https://scainetprr.hyperhard.space/toolkit.html">
+<meta property="og:image" content="https://scainetprr.hyperhard.space/Imagenes/Banners/image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Staff Toolkit · scainetprr">
+<meta name="twitter:description" content="Portafolio de scainetprr (Dylan David Gomez): 9 años creando servidores de Minecraft y 5 años como staff. Configuración, moderación y desarrollo.">
+<meta name="twitter:image" content="https://scainetprr.hyperhard.space/Imagenes/Banners/image.jpg">
+<link rel="apple-touch-icon" href="https://scainetprr.hyperhard.space/Imagenes/apple-touch-icon.png">
+<meta name="theme-color" content="#040610">
+
 <link rel="icon" type="image/png" href="Imagenes/favicon.png">
 <style>
 :root{--bg:#0a0e1a;--card:#131a30;--line:#26304d;--red:#e11d2e;--blue:#2b7fff;--w:#eef1f8;--mut:#8b94ad;--grn:#3ddc84}
@@ -16,7 +34,7 @@ a{color:var(--blue)}
 h1{font-size:32px;margin:12px 0 4px}
 .sub{color:var(--mut);font-size:14px;margin-bottom:20px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;margin-bottom:14px}
-h3{margin-bottom:12px}
+h2,h3{margin-bottom:12px}
 label{color:var(--mut);font-size:12px;display:block;margin:10px 0 5px}
 select,input[type=text]{width:100%;padding:11px 14px;background:rgba(0,0,0,.4);border:1px solid rgba(255,255,255,.14);border-radius:10px;color:#fff;font-size:14px;outline:none;box-sizing:border-box}
 .btn{padding:12px 22px;border-radius:10px;font-weight:700;font-size:14px;cursor:pointer;border:1px solid var(--line);background:#1c2440;color:#fff;margin-top:12px}
@@ -27,18 +45,19 @@ select,input[type=text]{width:100%;padding:11px 14px;background:rgba(0,0,0,.4);b
 .chk input{width:18px;height:18px;margin-top:3px;accent-color:var(--red)}
 .mut{color:var(--mut);font-size:13px}
 footer{color:var(--mut);font-size:12px;text-align:center;margin-top:26px}
-select{transition:border-color .25s,box-shadow .25s}select:hover{border-color:#3a4560}select:focus{border-color:var(--red);box-shadow:0 0 0 3px #e11d2e33,0 0 18px #e11d2e44;outline:none}select option{background:#131a30;color:#eef1f8;padding:10px}select option:checked{background:#e11d2e;color:#fff}body{background:radial-gradient(900px 400px at 15% 0%,#2b7fff22,transparent 60%),radial-gradient(900px 400px at 85% 0%,#e11d2e22,transparent 60%),var(--bg)}.card{transition:transform .3s,box-shadow .3s,border-color .3s}.card:hover{transform:translateY(-4px);border-color:var(--red);box-shadow:0 10px 30px #e11d2e33}h1{text-shadow:0 0 30px #e11d2e44}.rv{opacity:0;transform:translateY(22px);transition:opacity .55s ease,transform .55s ease}.rv.vis{opacity:1;transform:none}#stars{position:fixed;inset:0;z-index:0;pointer-events:none}.wrap{position:relative;z-index:1}.orb{position:fixed;border-radius:50%;filter:blur(110px);z-index:0;opacity:.32;pointer-events:none}.o1{width:480px;height:480px;background:#e11d2e;top:-160px;right:-120px;animation:drift 14s ease-in-out infinite alternate}.o2{width:420px;height:420px;background:#2b7fff;bottom:-160px;left:-120px;animation:drift 18s ease-in-out infinite alternate-reverse}@keyframes drift{to{transform:translate(-70px,60px) scale(1.15)}}.shead h2{background:linear-gradient(90deg,#ffffff,#ffc9d1 70%,#e11d2e);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;filter:drop-shadow(0 0 18px #e11d2e44)}.card,.vcard,.exp,.statBig,.proj{box-shadow:0 12px 34px #00000088,inset 0 1px 0 #ffffff1f;border-color:#33406b}.wrap>h1{background:linear-gradient(90deg,#ffffff,#ffc9d1 70%,#e11d2e);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;filter:drop-shadow(0 0 22px #e11d2e55)}.shead{border-bottom:1px solid #2b3a66}</style>
+select{transition:border-color .25s,box-shadow .25s}select:hover{border-color:#3a4560}select:focus{border-color:var(--red);box-shadow:0 0 0 3px #e11d2e33,0 0 18px #e11d2e44;outline:none}select option{background:#131a30;color:#eef1f8;padding:10px}select option:checked{background:#e11d2e;color:#fff}body{background:radial-gradient(900px 400px at 15% 0%,#2b7fff22,transparent 60%),radial-gradient(900px 400px at 85% 0%,#e11d2e22,transparent 60%),var(--bg)}.card{transition:transform .3s,box-shadow .3s,border-color .3s}.card:hover{transform:translateY(-4px);border-color:var(--red);box-shadow:0 10px 30px #e11d2e33}h1{text-shadow:0 0 30px #e11d2e44}.rv{opacity:0;transform:translateY(22px);transition:opacity .55s ease,transform .55s ease}.rv.vis{opacity:1;transform:none}#stars{position:fixed;inset:0;z-index:0;pointer-events:none}.wrap{position:relative;z-index:1}.orb{position:fixed;border-radius:50%;filter:blur(110px);z-index:0;opacity:.32;pointer-events:none}.o1{width:480px;height:480px;background:#e11d2e;top:-160px;right:-120px;animation:drift 14s ease-in-out infinite alternate}.o2{width:420px;height:420px;background:#2b7fff;bottom:-160px;left:-120px;animation:drift 18s ease-in-out infinite alternate-reverse}@keyframes drift{to{transform:translate(-70px,60px) scale(1.15)}}.shead h2{color:#fff}.card,.vcard,.exp,.statBig,.proj{box-shadow:0 12px 34px #00000088,inset 0 1px 0 #ffffff1f;border-color:#33406b}.wrap>h1{color:#fff}.shead{border-bottom:1px solid #2b3a66}</style>
 </head>
 <body><canvas id="stars"></canvas><div class="orb o1"></div><div class="orb o2"></div>
 <script>(function(){var cv=document.getElementById('stars');if(!cv)return;var cx=cv.getContext('2d'),P=[];function rs(){cv.width=innerWidth;cv.height=innerHeight}rs();addEventListener('resize',rs);for(var i=0;i<70;i++)P.push({x:Math.random()*innerWidth,y:Math.random()*innerHeight,r:Math.random()*1.6+.4,s:Math.random()*.4+.12,c:['#ffffff','#e11d2e','#2b7fff'][i%3]});(function anim(){cx.clearRect(0,0,cv.width,cv.height);for(var k=0;k<P.length;k++){var p=P[k];p.y-=p.s;if(p.y<0){p.y=cv.height;p.x=Math.random()*cv.width}cx.globalAlpha=.65;cx.fillStyle=p.c;cx.beginPath();cx.arc(p.x,p.y,p.r,0,7);cx.fill()}cx.globalAlpha=1;requestAnimationFrame(anim)})();})();
 </script>
 <div class="wrap">
+<main>
 <a class="back" href="index.html">← Volver al portafolio</a>
 <h1>Staff Toolkit</h1>
 <p class="sub">Calculadora de sanciones, generador de reportes y checklist de SS. Criterio estándar Survival OP / FullPvP.</p>
-<div class="card"><h3>Calculadora de sanciones</h3>
+<div class="card"><h2>Calculadora de sanciones</h2>
 <label>Falta</label>
-<select id="falta">
+<select aria-label="Hacks / clientes ilegales" id="falta">
 <option value="hacks">Hacks / clientes ilegales</option>
 <option value="insultos">Insultos / toxicidad</option>
 <option value="spam">Spam / flood</option>
@@ -48,26 +67,26 @@ select{transition:border-color .25s,box-shadow .25s}select:hover{border-color:#3
 <option value="abuso">Abuso de bugs / dupes</option>
 </select>
 <label>Gravedad</label>
-<select id="grav"><option value="0">Leve</option><option value="1">Media</option><option value="2">Grave</option></select>
+<select aria-label="Leve" id="grav"><option value="0">Leve</option><option value="1">Media</option><option value="2">Grave</option></select>
 <label>Reincidencia</label>
-<select id="rei"><option value="0">Primera vez</option><option value="1">Segunda vez</option><option value="2">Tercera o más</option></select>
+<select aria-label="Primera vez" id="rei"><option value="0">Primera vez</option><option value="1">Segunda vez</option><option value="2">Tercera o más</option></select>
 <button class="btn p" onclick="calc()">Calcular sanción</button>
 <div class="res" id="outCalc" style="display:none"></div>
 <p class="mut" style="margin-top:8px">Guía orientativa. El criterio final siempre lo pone el staff a cargo con evidencia.</p>
 </div>
-<div class="card"><h3>Generador de reporte (plantilla staff)</h3>
+<div class="card"><h2>Generador de reporte (plantilla staff)</h2>
 <label>Tipo de plantilla</label>
-<select id="rTipo"><option value="MUTE">MUTE</option><option value="BAN">BAN</option><option value="KICK">KICK</option><option value="WARN">WARN</option></select>
-<label>IGN (nick exacto del jugador)</label><input type="text" id="rUser" placeholder="Nick exacto">
-<label>Razón</label><input type="text" id="rFalta" placeholder="Ej: insultos reiterados en chat">
-<label>Pruebas (claras y relacionadas con el motivo)</label><input type="text" id="rEv" placeholder="Ej: captura 21:04, video 0:32">
-<label>Tu nick (staff)</label><input type="text" id="rStaff" placeholder="Ej: scainetprr">
+<select aria-label="MUTE" id="rTipo"><option value="MUTE">MUTE</option><option value="BAN">BAN</option><option value="KICK">KICK</option><option value="WARN">WARN</option></select>
+<label>IGN (nick exacto del jugador)</label><input aria-label="Nick exacto" type="text" id="rUser" placeholder="Nick exacto">
+<label>Razón</label><input aria-label="insultos reiterados en chat" type="text" id="rFalta" placeholder="Ej: insultos reiterados en chat">
+<label>Pruebas (claras y relacionadas con el motivo)</label><input aria-label="captura 21:04, video 0:32" type="text" id="rEv" placeholder="Ej: captura 21:04, video 0:32">
+<label>Tu nick (staff)</label><input aria-label="scainetprr" type="text" id="rStaff" placeholder="Ej: scainetprr">
 <button class="btn p" onclick="genRep()">Generar y copiar</button>
 <div class="res" id="outRep" style="display:none"></div>
 <p class="mut" style="margin-top:8px">Recuerda: completa todos los apartados. El uso incorrecto o incompleto de la plantilla puede provocar que el reporte no sea tomado en cuenta.</p>
 </div>
 
-<div class="card"><h3>Checklist de SS (screenshare)</h3>
+<div class="card"><h2>Checklist de SS (screenshare)</h2>
 <div class="chk"><input type="checkbox" id="c1"><label for="c1" style="margin:0">Congelar al jugador (/freeze) e informar el motivo con calma</label></div>
 <div class="chk"><input type="checkbox" id="c2"><label for="c2" style="margin:0">Pedir AnyDesk/Discord y apagar el cliente antes de revisar</label></div>
 <div class="chk"><input type="checkbox" id="c3"><label for="c3" style="margin:0">Revisar procesos, papelera, .minecraft/mods y accesos recientes</label></div>
@@ -76,6 +95,7 @@ select{transition:border-color .25s,box-shadow .25s}select:hover{border-color:#3
 <div class="chk"><input type="checkbox" id="c6"><label for="c6" style="margin:0">Si se desconecta = evasión: ban + registro de evidencia</label></div>
 <p class="mut" id="ssCount" style="margin-top:10px">0/6 pasos</p>
 </div>
+</main>
 <footer>scainetprr · Staff Toolkit</footer>
 </div>
 <script>

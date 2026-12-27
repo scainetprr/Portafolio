@@ -2,9 +2,27 @@
 <html lang="es">
 <head>
 <meta charset="UTF-8">
+<meta name="description" content="Aldeano de Tradeos: asistente de intercambios y tradeos para tu servidor de Minecraft.">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="robots" content="noindex,nofollow">
 <title>Aldeano IA · scainetprr</title>
+<link rel="canonical" href="https://scainetprr.hyperhard.space/aldeano.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="scainetprr — Staff Portfolio">
+<meta property="og:locale" content="es_CO">
+<meta property="og:title" content="Aldeano IA · scainetprr">
+<meta property="og:description" content="Portafolio de scainetprr (Dylan David Gomez): 9 años creando servidores de Minecraft y 5 años como staff. Configuración, moderación y desarrollo.">
+<meta property="og:url" content="https://scainetprr.hyperhard.space/aldeano.html">
+<meta property="og:image" content="https://scainetprr.hyperhard.space/Imagenes/Banners/image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Aldeano IA · scainetprr">
+<meta name="twitter:description" content="Portafolio de scainetprr (Dylan David Gomez): 9 años creando servidores de Minecraft y 5 años como staff. Configuración, moderación y desarrollo.">
+<meta name="twitter:image" content="https://scainetprr.hyperhard.space/Imagenes/Banners/image.jpg">
+<link rel="apple-touch-icon" href="https://scainetprr.hyperhard.space/Imagenes/apple-touch-icon.png">
+<meta name="theme-color" content="#040610">
+
 <link rel="icon" type="image/png" href="Imagenes/favicon.png">
 <style>
 :root{--bg:#040610;--card:rgba(15,20,35,.65);--line:rgba(139,92,246,.18);--red:#e11d2e;--blue:#5865F2;--w:#f0f2ff;--mut:#8b94ad;--grn:#3ddc84;--emr:#10b981;--purple:#8b5cf6}
@@ -24,7 +42,7 @@ main{max-width:780px;margin:auto;padding:24px}
 .hero-t{text-align:center;padding:20px 0 8px}
 .hero-t .face{font-size:64px;filter:drop-shadow(0 0 22px #10b98188);animation:float 4s ease-in-out infinite;display:inline-block}
 @keyframes float{50%{transform:translateY(-8px)}}
-.hero-t h1{font:700 clamp(28px,4vw,42px) 'Segoe UI',system-ui;margin:10px 0;background:linear-gradient(90deg,#fff 30%,#6ee7b7);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero-t h1{font:700 clamp(28px,4vw,42px) 'Segoe UI',system-ui;margin:10px 0;color:#fff}
 .eyebrow{color:var(--emr);font-size:10px;font-family:'Press Start 2P',monospace;letter-spacing:2px}
 .lead{color:var(--mut);max-width:560px;margin:0 auto;font-size:14px}
 .glass{background:var(--card);backdrop-filter:blur(20px);border:1px solid rgba(255,255,255,.07);border-radius:16px;box-shadow:0 8px 32px rgba(0,0,0,.4)}
@@ -104,7 +122,7 @@ cx.globalAlpha=1;requestAnimationFrame(anim);
     <div class="chat-box" id="chat"></div>
     <div class="quick" id="quick"></div>
     <div class="row">
-      <input type="text" id="qin" placeholder="Ej: que es un agujero negro?" maxlength="300">
+      <input aria-label="que es un agujero negro?" type="text" id="qin" placeholder="Ej: que es un agujero negro?" maxlength="300">
       <button class="btn p" id="bSend">Enviar</button>
     </div>
     <div class="tools">

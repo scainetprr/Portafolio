@@ -2,9 +2,27 @@
 <html lang="es">
 <head>
 <meta charset="UTF-8">
+<meta name="description" content="Wiki de comandos de Minecraft: buscador, constructor de rangos con LuckPerms y tutoriales para staff.">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="robots" content="noindex,nofollow">
 <title>Wiki de Comandos · scainetprr</title>
+<link rel="canonical" href="https://scainetprr.hyperhard.space/wiki.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="scainetprr — Staff Portfolio">
+<meta property="og:locale" content="es_CO">
+<meta property="og:title" content="Wiki de Comandos · scainetprr">
+<meta property="og:description" content="Portafolio de scainetprr (Dylan David Gomez): 9 años creando servidores de Minecraft y 5 años como staff. Configuración, moderación y desarrollo.">
+<meta property="og:url" content="https://scainetprr.hyperhard.space/wiki.html">
+<meta property="og:image" content="https://scainetprr.hyperhard.space/Imagenes/Banners/image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Wiki de Comandos · scainetprr">
+<meta name="twitter:description" content="Portafolio de scainetprr (Dylan David Gomez): 9 años creando servidores de Minecraft y 5 años como staff. Configuración, moderación y desarrollo.">
+<meta name="twitter:image" content="https://scainetprr.hyperhard.space/Imagenes/Banners/image.jpg">
+<link rel="apple-touch-icon" href="https://scainetprr.hyperhard.space/Imagenes/apple-touch-icon.png">
+<meta name="theme-color" content="#040610">
+
 <link rel="icon" type="image/png" href="Imagenes/favicon.png">
 <style>
 :root{--bg:#040610;--card:#131a30;--line:#26304d;--red:#e11d2e;--blue:#2b7fff;--w:#eef1f8;--mut:#8b94ad;--grn:#3ddc84}
@@ -13,18 +31,18 @@ body{background:#040610;color:var(--w);font-family:Segoe UI,system-ui,Arial,sans
 .wrap{max-width:820px;margin:auto;position:relative;z-index:1}
 a{color:var(--blue)}
 .back{font-size:14px}
-h1{font-size:32px;margin:12px 0 4px;background:linear-gradient(90deg,#fff,#a5b4fc);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+h1{font-size:32px;margin:12px 0 4px;color:#fff}
 .sub{color:var(--mut);font-size:14px;margin-bottom:20px}
 input[type=text]{width:100%;padding:13px 18px;background:rgba(0,0,0,.4);border:1px solid rgba(255,255,255,.14);border-radius:12px;color:#fff;font-size:16px;outline:none;margin-bottom:12px}
 .tags{margin-bottom:16px}
 .tags button{background:#161d33;color:#fff;border:1px solid var(--line);border-radius:99px;padding:7px 16px;margin:4px;cursor:pointer;font-size:13px;transition:all .2s}
 .tags button:hover{border-color:var(--blue)}
-.tags button.on{background:var(--blue);border-color:var(--blue)}
+.tags button.on{background:#1554c0;border-color:#1554c0}
 .cmd{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:10px;transition:transform .2s}
 .cmd:hover{transform:translateY(-2px)}
 .cmd code{font-family:Consolas,monospace;font-size:15px;color:#fff;background:#0a0e1c;padding:3px 10px;border-radius:6px;cursor:pointer;display:inline-block}
 .cmd code:hover{background:#1a2440}
-.cmd .pl{font-size:11px;letter-spacing:1px;color:var(--red);font-weight:700}
+.cmd .pl{font-size:11px;letter-spacing:1px;color:#ff6b75;font-weight:700}
 .cmd p{color:#c0c8dc;font-size:14px;margin:8px 0 4px}
 .cmd .pm{font-family:Consolas,monospace;font-size:12px;color:var(--mut)}
 .mut{color:var(--mut);font-size:13px}
@@ -83,23 +101,23 @@ cx.globalAlpha=1;requestAnimationFrame(anim);
 <a class="back" href="index.html">&larr; Volver al portafolio</a>
 <h1>Wiki de Comandos</h1>
 <p class="sub">Buscador de comandos Minecraft y Discord con permisos y ejemplos. Clic en un comando para copiarlo.</p>
-<input type="text" id="q" placeholder="Buscar comando, permiso o plugin... (ej: mute, lp, rg, chunky, tab)" oninput="draw()">
+<input aria-label="Buscar comando, permiso o plugin..." type="text" id="q" placeholder="Buscar comando, permiso o plugin... (ej: mute, lp, rg, chunky, tab)" oninput="draw()">
 <div class="tags" id="tags"></div>
 <div id="list"></div>
 <div class="card">
-<h3 style="font-size:19px;margin-bottom:4px">Constructor de rangos LuckPerms</h3>
+<h2 style="font-size:19px;margin-bottom:4px">Constructor de rangos LuckPerms</h2>
 <p class="mut">Define rangos con herencia y prefijos. Genera el script listo para pegar en consola.</p>
 <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin-top:10px">
-<div><label class="mut" style="font-size:12px">Rango</label><input type="text" id="rkName" placeholder="ej: mod" style="padding:10px 12px;background:rgba(0,0,0,.4);border:1px solid rgba(255,255,255,.14);border-radius:8px;color:#fff;font-size:14px;outline:none;width:100%"></div>
-<div><label class="mut" style="font-size:12px">Prefijo</label><input type="text" id="rkPrefix" placeholder="ej: &amp;c[Mod]" style="padding:10px 12px;background:rgba(0,0,0,.4);border:1px solid rgba(255,255,255,.14);border-radius:8px;color:#fff;font-size:14px;outline:none;width:100%"></div>
-<div><label class="mut" style="font-size:12px">Hereda de</label><input type="text" id="rkParent" placeholder="ej: helper" style="padding:10px 12px;background:rgba(0,0,0,.4);border:1px solid rgba(255,255,255,.14);border-radius:8px;color:#fff;font-size:14px;outline:none;width:100%"></div>
+<div><label class="mut" style="font-size:12px">Rango</label><input aria-label="mod" type="text" id="rkName" placeholder="ej: mod" style="padding:10px 12px;background:rgba(0,0,0,.4);border:1px solid rgba(255,255,255,.14);border-radius:8px;color:#fff;font-size:14px;outline:none;width:100%"></div>
+<div><label class="mut" style="font-size:12px">Prefijo</label><input aria-label="&amp;c[Mod]" type="text" id="rkPrefix" placeholder="ej: &amp;c[Mod]" style="padding:10px 12px;background:rgba(0,0,0,.4);border:1px solid rgba(255,255,255,.14);border-radius:8px;color:#fff;font-size:14px;outline:none;width:100%"></div>
+<div><label class="mut" style="font-size:12px">Hereda de</label><input aria-label="helper" type="text" id="rkParent" placeholder="ej: helper" style="padding:10px 12px;background:rgba(0,0,0,.4);border:1px solid rgba(255,255,255,.14);border-radius:8px;color:#fff;font-size:14px;outline:none;width:100%"></div>
 </div>
 <div style="margin-top:10px;display:flex;gap:8px;flex-wrap:wrap">
 <button class="btn p" id="btnAdd">+ Agregar rango</button>
 <button class="btn" id="btnReset">Restablecer ejemplo</button>
 </div>
 <div id="rankRows" style="margin-top:10px"></div>
-<h4 style="margin:14px 0 6px">Script generado</h4>
+<h3 style="font-size:16px;margin:14px 0 6px">Script generado</h3>
 <pre id="scriptOut">Agrega rangos para generar el script.</pre>
 <div style="margin-top:10px;display:flex;gap:8px;flex-wrap:wrap">
 <button class="btn" id="btnCopy">Copiar script</button>
@@ -107,7 +125,7 @@ cx.globalAlpha=1;requestAnimationFrame(anim);
 </div>
 </div>
 <div class="card">
-<h3 style="font-size:19px;margin-bottom:8px">Tutoriales rapidos</h3>
+<h2 style="font-size:19px;margin-bottom:8px">Tutoriales rapidos</h2>
 <details><summary>LuckPerms: sistema de rangos completo</summary><p class="mut"><b>Paso 1:</b> Instala LuckPerms y reinicia.<br><b>Paso 2:</b> <code>/lp creategroup helper</code><br><b>Paso 3:</b> <code>/lp group helper permission set essentials.kick true</code><br><b>Paso 4:</b> <code>/lp user nick parent set helper</code><br><b>Paso 5:</b> <code>/lp editor</code> para gestion visual.</p></details>
 <details><summary>EssentialsX: comandos esenciales</summary><p class="mut"><b>Spawn:</b> <code>/setspawn</code><br><b>Homes:</b> Activa en config.yml<br><b>TPA:</b> <code>/tpa nick</code> + <code>/tpaccept</code><br><b>Kits:</b> Define en config.yml<br><b>Economy:</b> <code>/pay nick 100</code></p></details>
 <details><summary>Tu primer bot de Discord</summary><p class="mut"><b>1)</b> Crea app en discord.com/developers<br><b>2)</b> Activa Privileged Intents<br><b>3)</b> Invita con scope bot<br><b>4)</b> Empieza con <code>/ping</code></p></details>

@@ -4,6 +4,23 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Staff Wiki · Rangos y funciones · scainetprr</title>
+<link rel="canonical" href="https://scainetprr.hyperhard.space/staffwiki.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="scainetprr — Staff Portfolio">
+<meta property="og:locale" content="es_CO">
+<meta property="og:title" content="Staff Wiki · Rangos y funciones · scainetprr">
+<meta property="og:description" content="Qué hace cada rango del staff de Minecraft: función, puede, no puede, herramientas y requisitos de ascenso. Basado en Hypixel y servidores grandes.">
+<meta property="og:url" content="https://scainetprr.hyperhard.space/staffwiki.html">
+<meta property="og:image" content="https://scainetprr.hyperhard.space/Imagenes/Banners/image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Staff Wiki · Rangos y funciones · scainetprr">
+<meta name="twitter:description" content="Qué hace cada rango del staff de Minecraft: función, puede, no puede, herramientas y requisitos de ascenso. Basado en Hypixel y servidores grandes.">
+<meta name="twitter:image" content="https://scainetprr.hyperhard.space/Imagenes/Banners/image.jpg">
+<link rel="apple-touch-icon" href="https://scainetprr.hyperhard.space/Imagenes/apple-touch-icon.png">
+<meta name="theme-color" content="#040610">
+
 <meta name="description" content="Qué hace cada rango del staff de Minecraft: función, puede, no puede, herramientas y requisitos de ascenso. Basado en Hypixel y servidores grandes.">
 <link rel="icon" type="image/png" href="Imagenes/favicon.png">
 <style>
@@ -13,7 +30,7 @@ body{background:#040610;color:var(--w);font-family:Segoe UI,system-ui,Arial,sans
 .wrap{max-width:940px;margin:auto;position:relative;z-index:1}
 a{color:var(--blue)}
 .back{font-size:14px}
-h1{font-size:32px;margin:12px 0 4px;background:linear-gradient(90deg,#ffffff,#ffc9d1 70%,#e11d2e);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;filter:drop-shadow(0 0 22px #e11d2e55)}
+h1{font-size:32px;margin:12px 0 4px;color:#fff}
 .sub{color:var(--mut);font-size:14px;margin-bottom:18px}
 input[type=text]{width:100%;padding:13px 18px;background:rgba(0,0,0,.4);border:1px solid rgba(255,255,255,.14);border-radius:12px;color:#fff;font-size:16px;outline:none;margin-bottom:12px}
 input[type=text]:focus{border-color:var(--red);box-shadow:0 0 0 3px #e11d2e33}
@@ -33,7 +50,7 @@ input[type=text]:focus{border-color:var(--red);box-shadow:0 0 0 3px #e11d2e33}
 .rhead{display:flex;align-items:center;gap:14px;margin-bottom:8px}
 .ric{font-size:38px;filter:drop-shadow(0 0 14px rgba(47,126,255,.5));animation:tfloat 3.6s ease-in-out infinite}
 @keyframes tfloat{0%,100%{transform:translateY(0) rotate(-4deg)}50%{transform:translateY(-8px) rotate(4deg)}}
-.rhead h3{font-size:19px;line-height:1.25}
+.rhead h2{font-size:19px;line-height:1.25}
 .chip{display:inline-block;font-size:10px;letter-spacing:1px;padding:3px 9px;border-radius:99px;border:1px solid currentColor;vertical-align:middle;margin-left:8px;font-weight:700}
 .lvl{margin-left:auto;font-size:11px;color:var(--mut);border:1px dashed var(--line);border-radius:8px;padding:4px 9px;white-space:nowrap}
 .alias{font-size:12px;color:var(--mut)}
@@ -66,7 +83,7 @@ footer{color:var(--mut);font-size:12px;text-align:center;margin-top:24px}
 .glow{position:fixed;border-radius:50%;filter:blur(120px);z-index:-2;pointer-events:none;opacity:.06}
 .glow.g1{width:400px;height:400px;top:-140px;right:-8%;background:#e11d2e;animation:drift 12s ease-in-out infinite alternate}
 .glow.g2{width:350px;height:350px;bottom:-140px;left:-8%;background:#5865F2;animation:drift 15s ease-in-out infinite alternate-reverse}
-@media(max-width:700px){.duo{grid-template-columns:1fr}.lvl{display:none}.rhead h3{font-size:17px}}
+@media(max-width:700px){.duo{grid-template-columns:1fr}.lvl{display:none}.rhead h2{font-size:17px}}
 </style>
 </head>
 <body>
@@ -106,7 +123,7 @@ requestAnimationFrame(anim);
 <a class="back" href="index.html">&larr; Volver al portafolio</a>
 <h1>Staff Wiki</h1>
 <p class="sub">Qué hace cada rango del staff: función, permisos, límites y ascenso. Basado en Hypixel, Lunaris, SuperCraft, CiudadFutura, Mithrandir y guías de administración de MC.</p>
-<input type="text" id="q" placeholder="Buscar rango o función... (ej: ban, tickets, logs)" oninput="draw()">
+<input aria-label="Buscar rango o función..." type="text" id="q" placeholder="Buscar rango o función... (ej: ban, tickets, logs)" oninput="draw()">
 <div class="tags" id="tags"></div>
 <div class="ladder">
 <b>Escala estándar (la usan la mayoría de servidores):</b>
@@ -115,7 +132,7 @@ requestAnimationFrame(anim);
 <span class="step" style="border-color:#2b7fff;color:#2b7fff">Helper</span><span class="ar">&rarr;</span>
 <span class="step" style="border-color:#3ddc84;color:#3ddc84">Moderador</span><span class="ar">&rarr;</span>
 <span class="step" style="border-color:#a855f7;color:#a855f7">Sr. Moderador</span><span class="ar">&rarr;</span>
-<span class="step" style="border-color:#e11d2e;color:#e11d2e">Administrador</span><span class="ar">&rarr;</span>
+<span class="step" style="border-color:#e11d2e;color:#ff6b75">Administrador</span><span class="ar">&rarr;</span>
 <span class="step" style="border-color:#ff4d6d;color:#ff4d6d">Head Admin</span><span class="ar">&rarr;</span>
 <span class="step" style="border-color:#f5a623;color:#f5a623">Manager</span><span class="ar">&rarr;</span>
 <span class="step" style="border-color:#fff;color:#fff">Owner</span>
@@ -156,7 +173,7 @@ puede:['Todo lo del Mod con más antigüedad','Sanciones temporales más largas'
 no:['Contratar o despedir (es de Admin)','Cambiar reglas o eventos','Configurar plugins del servidor','Acceso total a consola'],
 h:['/tempban 30d','Appeals en panel','/vulcan checks','Grabaciones de entrenamiento','Reportes de actividad'],
 u:'Antigüedad + liderazgo demostrado (entrenamientos hechos, casos bien resueltos). Se llega por nominación de Admin o Manager.'},
-{ico:'🔴',n:'Administrador',tag:'ADMIN',c:'#e11d2e',rama:'Administración',lvl:'Nivel 5',
+{ico:'🔴',n:'Administrador',tag:'ADMIN',c:'#ff6b75',rama:'Administración',lvl:'Nivel 5',
 alias:'Admin · Administrador · Coordinador',
 f:'Gestiona el servidor y la comunidad: configura plugins, organiza eventos, maneja la economía y toma decisiones operativas. En Hypixel los Admins son empleados remunerados; en servidores pequeños es el rango del dueño directo.',
 puede:['Todo lo de Mod + permisos OP','Instalar y configurar plugins','Crear eventos y danos','/gamemode, /give, /tpahere','Gestionar regiones (WorldGuard)','Contratar staff junior','Acceso a logs y bases de datos'],
@@ -210,7 +227,7 @@ if(F!=='all'&&r.rama!==F)continue;
 if(q&&(r.n+' '+r.alias+' '+r.f+' '+r.rama+' '+r.puede.join(' ')+' '+r.no.join(' ')).toLowerCase().indexOf(q)<0)continue;
 n++;
 h+='<div class="rcard">';
-h+='<div class="rhead"><span class="ric">'+r.ico+'</span><div><h3>'+esc(r.n)+'<span class="chip" style="color:'+r.c+'">'+esc(r.tag)+'</span></h3><div class="alias">'+esc(r.alias)+'</div></div><span class="lvl">'+esc(r.lvl)+'</span></div>';
+h+='<div class="rhead"><span class="ric">'+r.ico+'</span><div><h2>'+esc(r.n)+'<span class="chip" style="color:'+r.c+'">'+esc(r.tag)+'</span></h2><div class="alias">'+esc(r.alias)+'</div></div><span class="lvl">'+esc(r.lvl)+'</span></div>';
 h+='<p class="func">'+r.f+'</p>';
 h+='<div class="duo"><div class="box ok"><b>✓ PUEDE</b><ul><li>'+r.puede.join('</li><li>')+'</li></ul></div>';
 h+='<div class="box no"><b>✗ NO PUEDE</b><ul><li>'+r.no.join('</li><li>')+'</li></ul></div></div>';

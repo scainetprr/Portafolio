@@ -2,9 +2,27 @@
 <html lang="es">
 <head>
 <meta charset="UTF-8">
+<meta name="description" content="PlayerCards: genera tarjetas de jugador de Minecraft con skin, estadísticas e información de la cuenta.">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="robots" content="noindex,nofollow">
 <title>PlayerCards · scainetprr</title>
+<link rel="canonical" href="https://scainetprr.hyperhard.space/playercards.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="scainetprr — Staff Portfolio">
+<meta property="og:locale" content="es_CO">
+<meta property="og:title" content="PlayerCards · scainetprr">
+<meta property="og:description" content="Portafolio de scainetprr (Dylan David Gomez): 9 años creando servidores de Minecraft y 5 años como staff. Configuración, moderación y desarrollo.">
+<meta property="og:url" content="https://scainetprr.hyperhard.space/playercards.html">
+<meta property="og:image" content="https://scainetprr.hyperhard.space/Imagenes/Banners/image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="PlayerCards · scainetprr">
+<meta name="twitter:description" content="Portafolio de scainetprr (Dylan David Gomez): 9 años creando servidores de Minecraft y 5 años como staff. Configuración, moderación y desarrollo.">
+<meta name="twitter:image" content="https://scainetprr.hyperhard.space/Imagenes/Banners/image.jpg">
+<link rel="apple-touch-icon" href="https://scainetprr.hyperhard.space/Imagenes/apple-touch-icon.png">
+<meta name="theme-color" content="#040610">
+
 <link rel="icon" type="image/png" href="Imagenes/favicon.png">
 <script src="https://cdn.jsdelivr.net/npm/skinview3d@3.1.0/bundles/skinview3d.bundle.js"></script>
 <style>
@@ -23,7 +41,7 @@ header{max-width:1120px;margin:auto;padding:20px 24px;display:flex;align-items:c
 .back:hover{border-color:var(--a)}
 main{max-width:1120px;margin:auto;padding:24px}
 .hero-t{text-align:center;padding:28px 0 8px}
-.hero-t h1{font:700 clamp(28px,4.5vw,46px) 'Space Grotesk',system-ui;margin:10px 0;background:linear-gradient(90deg,#fff 25%,#a5b4fc);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 24px rgba(88,101,242,.35))}
+.hero-t h1{font:700 clamp(28px,4.5vw,46px) 'Space Grotesk',system-ui;margin:10px 0;color:#fff)}
 .eyebrow{color:#a5b4fc;font-size:10px;font-family:'Press Start 2P',monospace;letter-spacing:2px}
 .lead{color:var(--mut);max-width:680px;margin:0 auto}
 .glass{background:var(--panel);backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,.08);border-radius:15px;box-shadow:0 8px 32px rgba(0,0,0,.3)}
@@ -49,7 +67,7 @@ label{display:flex;flex-direction:column;gap:8px;font-size:13px;color:var(--mut)
 #fallback img{image-rendering:pixelated;border-radius:10px;background:#000}
 .discord{background:#313338;border-radius:12px;padding:16px;max-width:520px}
 .dembed{border-left:4px solid #5865F2;background:#2b2d31;border-radius:0 8px 8px 0;padding:12px 14px}
-.dembed h4{margin:0 0 6px;font-size:15px;color:#fff}
+.dembed h3{margin:0 0 6px;font-size:15px;color:#fff}
 .dembed p{margin:0;font-size:13px;color:#dbdee1;white-space:pre-wrap}
 .dembed .dfoot{font-size:11px;color:#b5bac1;margin-top:8px}
 .dembed img.dthumb{float:right;width:80px;height:80px;border-radius:8px;margin-left:10px}
@@ -77,25 +95,25 @@ footer strong{color:#fff}
     <p class="lead">Escribe un nick: gira su skin en 3D y genera su tarjeta de Discord (bienvenida, staff, MVP…) lista para tu bot.</p>
   </div>
   <div class="searchbar">
-    <input id="nick" maxlength="16" placeholder="Nick exacto, ej. scainetprr" autocomplete="off">
+    <input aria-label="Nick exacto, ej. scainetprr" id="nick" maxlength="16" placeholder="Nick exacto, ej. scainetprr" autocomplete="off">
     <button class="btn primary" id="go" type="button">Invocar ✨</button>
   </div>
   <div class="grid2">
     <div class="card glass">
-      <h2 class="st">🧍 Visor 3D</h2>
+      <h2 class="st">Visor 3D</h2>
       <div id="stage"><span class="muted">Invoca un nick para ver su skin…</span></div>
       <div id="fallback"></div>
       <p class="muted" id="pInfo">Arrastra para girar · scroll para zoom.</p>
       <div class="rowbtns"><button type="button" class="btn" id="spinBtn">⏸ Pausar giro</button></div>
     </div>
     <div class="card glass">
-      <h2 class="st">💬 Tarjeta Discord</h2>
-      <label>Plantilla<select id="tpl"><option value="welcome">Bienvenida al servidor</option><option value="staff">Presentación Staff</option><option value="mvp">Jugador de la semana</option><option value="farewell">Despedida /baneo</option></select></label>
-      <label>Título<input id="eTitle" maxlength="80"></label>
-      <label>Descripción<textarea id="eDesc" maxlength="500"></textarea></label>
-      <label style="flex-direction:row;align-items:center;gap:10px">Color <input type="color" id="eColor" value="#5865F2" style="width:60px;padding:4px"></label>
-      <label>Pie<input id="eFoot" maxlength="60" placeholder="Servidor · Staff"></label>
-      <div class="discord"><div class="dembed" id="preview"><img class="dthumb" id="pvImg" alt="" style="display:none"><h4 id="pvTitle">Título</h4><p id="pvDesc">Descripción…</p><div class="dfoot" id="pvFoot"></div></div></div>
+      <h2 class="st">Tarjeta Discord</h2>
+      <label>Plantilla<select aria-label="Bienvenida al servidor" id="tpl"><option value="welcome">Bienvenida al servidor</option><option value="staff">Presentación Staff</option><option value="mvp">Jugador de la semana</option><option value="farewell">Despedida /baneo</option></select></label>
+      <label>Título<input aria-label="e Title" id="eTitle" maxlength="80"></label>
+      <label>Descripción<textarea aria-label="e Desc" id="eDesc" maxlength="500"></textarea></label>
+      <label style="flex-direction:row;align-items:center;gap:10px">Color <input aria-label="e Color" type="color" id="eColor" value="#5865F2" style="width:60px;padding:4px"></label>
+      <label>Pie<input aria-label="Servidor · Staff" id="eFoot" maxlength="60" placeholder="Servidor · Staff"></label>
+      <div class="discord"><div class="dembed" id="preview"><img class="dthumb" id="pvImg" alt="" style="display:none"><h3 id="pvTitle">Título</h3><p id="pvDesc">Descripción…</p><div class="dfoot" id="pvFoot"></div></div></div>
       <div class="rowbtns">
         <button type="button" class="btn primary" id="aiDesc">✨ Redactar con IA</button>
         <button type="button" class="btn" id="cpJson">Copiar JSON (bot) 🤖</button>
@@ -103,7 +121,7 @@ footer strong{color:#fff}
       </div>
       <details style="margin-top:10px"><summary style="cursor:pointer;font-size:12px;color:var(--mut)">⚙️ Configurar key de IA (opcional)</summary>
       <label style="margin-top:8px">Key Gemini (gratis en <a href="https://aistudio.google.com" target="_blank" style="color:var(--a)">aistudio.google.com</a>)
-      <input type="password" id="geminiKeyIn" placeholder="AIza...">
+      <input aria-label="Clave API de Gemini" type="password" id="geminiKeyIn" placeholder="AIza...">
       </label>
       <small class="muted">Sin key usa Pollinations (gratis, más lento).</small>
       </details>
