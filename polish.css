@@ -1,0 +1,61 @@
+/* polish.css — mejoras de diseño compartidas del portafolio (scainetprr)
+   Todo va en @layer: si una página ya define su propia regla (hover, foco...),
+   la suya gana; aquí solo aportamos donde falta. Sin típicos "tellos de IA"
+   (nada de morado de plantilla, texto con degradado ni brillos en botones). */
+@layer polish {
+
+html{scroll-behavior:smooth}
+::selection{background:rgba(225,29,46,.4);color:#fff}
+
+/* Transiciones suaves en elementos interactivos */
+a,button,input,select,textarea{
+  transition:transform .22s ease,filter .22s ease,border-color .22s ease,
+             background-color .22s ease,color .22s ease,outline-color .22s ease;
+}
+
+/* Botones: elevación táctil sutil + efecto de pulsación (sin brillo) */
+button,.btn{will-change:transform}
+button:hover:not(:disabled),.btn:hover{transform:translateY(-2px);filter:brightness(1.12)}
+button:active:not(:disabled),.btn:active{transform:translateY(0) scale(.98)}
+
+/* Foco accesible visible (requisito Lighthouse) */
+a:focus-visible,button:focus-visible,input:focus-visible,
+select:focus-visible,textarea:focus-visible,[tabindex]:focus-visible{
+  outline:2px solid #e11d2e;outline-offset:2px;
+}
+input:focus,textarea:focus,select:focus{border-color:#e11d2e;outline:1px solid #e11d2e;outline-offset:1px}
+
+/* Tarjetas: elevación y borde de acento donde la página no lo define */
+.card,.panel,article{transition:transform .3s ease,border-color .3s ease,filter .3s ease}
+.card:hover,.panel:hover,article:hover{transform:translateY(-3px);border-color:rgba(225,29,46,.45)}
+a.card:hover,article a.card:hover{filter:brightness(1.06)}
+
+/* Enlaces con acento de marca */
+a{text-decoration-color:rgba(225,29,46,.55);text-underline-offset:3px}
+a:hover{color:#ff6b76}
+
+/* Tipografía con más carácter */
+h1{letter-spacing:-.02em;line-height:1.15}
+h2{letter-spacing:-.01em}
+
+/* Barra de progreso de lectura (parte superior) */
+#pk-progress{
+  position:fixed;top:0;left:0;height:3px;width:0;
+  background:linear-gradient(90deg,#e11d2e,#ff7a5e);
+  z-index:2147483647;pointer-events:none;transition:width .08s linear;
+}
+
+/* Revelado al hacer scroll (para páginas sin sistema propio .rv/.vis) */
+.pk-reveal{opacity:0;transform:translateY(22px);
+  transition:opacity .65s ease,transform .65s ease;will-change:opacity,transform}
+.pk-reveal.pk-on{opacity:1;transform:none}
+
+/* Respeta a quien prefiera menos movimiento (accesibilidad) */
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .pk-reveal{opacity:1;transform:none;transition:none}
+  a,button,input,select,textarea,.card,.panel,article{transition:none}
+  button:hover:not(:disabled),.btn:hover,.card:hover,.panel:hover,article:hover{transform:none}
+}
+
+} /* fin @layer polish */

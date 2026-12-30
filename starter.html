@@ -62,6 +62,7 @@ footer{color:var(--mut);font-size:12px;text-align:center;margin-top:26px}
 .glow.g1{width:400px;height:400px;top:-140px;right:-8%;background:#e11d2e;animation:drift 12s ease-in-out infinite alternate}
 .glow.g2{width:350px;height:350px;bottom:-140px;left:-8%;background:#5865F2;animation:drift 15s ease-in-out infinite alternate-reverse}
 @keyframes drift{to{transform:translate(-50px,40px) scale(1.1)}}</style>
+<link rel="stylesheet" href="polish.css">
 </head>
 <body>
 <div class="bg-grid"></div>
@@ -128,5 +129,6 @@ function paintFarm(){var f=FARMS[FF],saved={};try{saved=JSON.parse(localStorage.
 drawFarms();paintFarm();
 </script>
 <script>(function(){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('vis');io.unobserve(e.target)}})},{threshold:.1});var cs=document.querySelectorAll('.card');for(var i=0;i<cs.length;i++){cs[i].classList.add('rv');cs[i].style.transitionDelay=(i%3)*.07+'s';io.observe(cs[i])}})();
-</script></body>
+</script><script src="polish.js" defer></script>
+</body>
 </html>

@@ -79,6 +79,7 @@ footer{text-align:center;padding:30px 20px;color:var(--mut);font-size:12px;borde
 @media(max-width:600px){.rankgrid{grid-template-columns:repeat(auto-fill,minmax(110px,1fr))}main{padding:16px 12px}}
 @media(prefers-reduced-motion:reduce){.glow{animation:none!important}.rank:hover{transform:none}}
 </style>
+<link rel="stylesheet" href="polish.css">
 </head>
 <body>
 <div class="bg-grid"></div>
@@ -286,5 +287,6 @@ var cbs=document.querySelectorAll('[data-cat]');
 for(var i=0;i<cbs.length;i++)(function(el){el.addEventListener('click',function(){newCase(el.getAttribute('data-cat'))})})(cbs[i]);
 home();
 </script>
+<script src="polish.js" defer></script>
 </body>
 </html>
