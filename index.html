@@ -738,6 +738,6 @@ sects.forEach(s=>sno.observe(s));
 // contador de visitas (Abacus API: 1 incremento por sesión, luego lectura)
 (function(){var el=document.getElementById('vcount');if(!el)return;var BASE='https://abacus.jasoncameron.dev',NS='scainetprr.github.io',KEY='portafolio';var done=false;try{done=sessionStorage.getItem('vc_done')==='1'}catch(e){}fetch(BASE+(done?'/get/':'/hit/')+NS+'/'+KEY).then(function(r){return r.json()}).then(function(d){if(d&&d.value!=null){el.textContent=d.value;try{sessionStorage.setItem('vc_done','1')}catch(e){}}}).catch(function(){var n=0;try{n=parseInt(localStorage.getItem('vc_local')||'0',10)+1;localStorage.setItem('vc_local',String(n))}catch(e){}el.textContent=n>0?n:'—'})})();
 </script>
-<script src="polish.js" defer></script>
+<script src="polish.js?v=2" defer></script>
 </body>
 </html>
